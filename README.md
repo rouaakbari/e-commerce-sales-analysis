@@ -21,4 +21,4 @@ Analyzed an e-commerce transactional dataset containing 541,909 initial records.
 *   **International Expansion:** Launch bulk-purchase discounts in high-AOV regions (Netherlands, Singapore, Australia) to maximize spending.
 *   **Customer Retention:** Implement a VIP loyalty program for top-tier spenders.
 *   **Operations:** Investigate the 8,872 negative quantity transactions (returns/cancellations) to identify quality issues.
-*   📄 **[Click here to view the full PDF Report](YOUR_PDF_FILE_NAME.pdf)**
+  
